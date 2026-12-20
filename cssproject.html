@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cricket Paradise – Premium Cricket Equipment</title>
+<meta name="claude:search" content="Cricket Paradise is an online cricket equipment shop page. Visitors browse bats, balls, helmets, gloves, pads, stumps, shoes and jerseys with prices in rupees. Green and gold sports-store look with illustrated product cards. Similar to a sports ecommerce storefront.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f8f3;--card:#fff;--ink:#14281d;--mute:#5a6b60;--green:#0e6b3a;--green2:#0a4a28;--gold:#f2b705;--red:#c8202f;--line:#e0e7dc;--shade:#eaf3e4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1711;--card:#16231a;--ink:#eef5ee;--mute:#9db3a3;--green:#2fae6a;--green2:#0a4a28;--line:#27382c;--shade:#1c2e22}}
+:root[data-theme="dark"]{--bg:#0d1711;--card:#16231a;--ink:#eef5ee;--mute:#9db3a3;--green:#2fae6a;--green2:#0a4a28;--line:#27382c;--shade:#1c2e22}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--green2);z-index:10}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--green2);color:#fff;box-shadow:0 2px 12px #0004}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;flex-wrap:wrap}
+.logo{font-size:1.5rem;font-weight:800;letter-spacing:.5px}.logo span{color:var(--gold)}
+nav{display:flex;gap:22px;flex-wrap:wrap;font-weight:600;font-size:.95rem}
+nav a{opacity:.85;border-bottom:2px solid transparent;padding-bottom:2px}nav a:hover{opacity:1;border-color:var(--gold)}
+.cart{background:var(--gold);color:#222;padding:8px 16px;border-radius:30px;font-weight:700;font-size:.9rem}
+.promo{background:var(--gold);color:#2a2000;text-align:center;font-weight:700;font-size:.85rem;padding:7px 12px}
+.hero{background:radial-gradient(circle at 80% 20%,#1f9a56 0,transparent 45%),linear-gradient(135deg,#0a4a28,#0e6b3a 60%,#14864a);color:#fff;padding:70px 0 80px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.tag{display:inline-block;background:#ffffff22;border:1px solid #ffffff55;padding:5px 14px;border-radius:30px;font-size:.8rem;letter-spacing:1px;text-transform:uppercase}
+.hero h1{font-size:clamp(2.2rem,5.5vw,3.9rem);line-height:1.08;margin:16px 0}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero p{max-width:480px;opacity:.9;margin-bottom:26px}
+.btn{display:inline-block;background:var(--gold);color:#222;padding:13px 28px;border-radius:30px;font-weight:800;box-shadow:0 6px 16px #0004;transition:.2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.o{background:transparent;color:#fff;border:2px solid #fff;box-shadow:none;margin-left:10px}
+.hero svg{width:100%;max-width:420px;justify-self:center;filter:drop-shadow(0 20px 30px #0006)}
+.stats{display:flex;gap:34px;margin-top:34px;flex-wrap:wrap}.stats b{display:block;font-size:1.6rem;color:var(--gold)}.stats small{opacity:.8}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-34px;position:relative}
+.cats a{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center;font-weight:700;box-shadow:0 8px 20px #0001;transition:.2s}
+.cats a:hover{transform:translateY(-4px);border-color:var(--green)}.cats span{display:block;font-size:1.7rem}
+section{padding:64px 0 10px}
+.head{text-align:center;margin-bottom:34px}.head h2{font-size:2rem}.head p{color:var(--mute)}
+.head h2::after{content:"";display:block;width:60px;height:4px;background:var(--gold);border-radius:4px;margin:10px auto 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;position:relative;transition:.25s;display:flex;flex-direction:column}
+.p:hover{transform:translateY(-6px);box-shadow:0 16px 34px #0002}
+.img{background:linear-gradient(160deg,var(--shade),var(--card));aspect-ratio:1;display:grid;place-items:center;padding:18px}
+.img svg{width:100%;height:100%;transition:.3s}.p:hover .img svg{transform:scale(1.08) rotate(-2deg)}
+.badge{position:absolute;top:12px;left:12px;background:var(--red);color:#fff;font-size:.72rem;font-weight:800;padding:4px 10px;border-radius:20px}
+.badge.n{background:var(--green)}
+.info{padding:16px 18px 20px;display:flex;flex-direction:column;gap:5px;flex:1}
+.info small{color:var(--mute);text-transform:uppercase;letter-spacing:1px;font-size:.7rem}
+.info h3{font-size:1.05rem}.stars{color:var(--gold);font-size:.9rem}.stars i{color:var(--mute);font-style:normal;font-size:.78rem;margin-left:4px}
+.price{display:flex;align-items:baseline;gap:10px;margin:4px 0 10px}
+.price b{font-size:1.4rem;color:var(--green)}.price s{color:var(--mute);font-size:.9rem}.price em{color:var(--red);font-style:normal;font-size:.8rem;font-weight:700}
+.add{margin-top:auto;text-align:center;background:var(--green);color:#fff;padding:11px;border-radius:10px;font-weight:700;transition:.2s}
+.add:hover{background:var(--green2)}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.feat div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;text-align:center}
+.feat span{font-size:2rem}.feat h4{margin:6px 0 4px}.feat p{color:var(--mute);font-size:.9rem}
+.banner{margin:64px 0 0;background:linear-gradient(120deg,var(--green2),var(--green));color:#fff;border-radius:22px;padding:44px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.banner h2{font-size:1.9rem}.banner h2 em{color:var(--gold);font-style:normal}
+footer{background:var(--green2);color:#d6e6da;margin-top:70px;padding:44px 0 26px}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:26px}
+footer h5{color:var(--gold);margin-bottom:10px}footer li{list-style:none;margin:5px 0;font-size:.9rem}
+.copy{border-top:1px solid #ffffff22;margin-top:28px;padding-top:16px;text-align:center;font-size:.82rem}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}.hero svg{max-width:280px}.cats{grid-template-columns:repeat(2,1fr)}.fg{grid-template-columns:1fr 1fr}nav{display:none}}
+</style>
+</head>
+<body>
+<div class="promo">🏏 Free delivery across India on orders above ₹2,999 · Use code PARADISE10 for 10% off</div>
+<header><div class="bar"><a class="logo" href="#top">Cricket<span>Paradise</span></a>
+<nav><a href="#top">Home</a><a href="#shop">Shop</a><a href="#why">Why Us</a><a href="#contact">Contact</a></nav>
+<a class="cart" href="#shop">🛒 Cart (0)</a></div></header>
+
+<div class="hero" id="top"><div class="wrap">
+<div><span class="tag">New season 2026 collection</span>
+<h1>Gear up for <em>glory</em> at Cricket Paradise</h1>
+<p>Professional-grade bats, balls, protective gear and apparel, trusted by club players and future champions.</p>
+<a class="btn" href="#shop">Shop Now</a><a class="btn o" href="#why">Why Us</a>
+<div class="stats"><div><b>10,000+</b><small>Happy players</small></div><div><b>150+</b><small>Top brands</small></div><div><b>4.8★</b><small>Average rating</small></div></div></div>
+<svg viewBox="0 0 300 300" aria-label="Cricket bat and ball"><g transform="rotate(30 150 150)"><rect x="138" y="10" width="24" height="70" rx="8" fill="#1b1b1b"/><rect x="138" y="30" width="24" height="5" fill="#c8202f"/><rect x="138" y="45" width="24" height="5" fill="#c8202f"/><rect x="138" y="60" width="24" height="5" fill="#c8202f"/><rect x="110" y="78" width="80" height="200" rx="14" fill="#e8c27c"/><rect x="144" y="78" width="12" height="190" fill="#cf9f55"/><rect x="110" y="225" width="80" height="12" fill="#c8202f"/></g><circle cx="230" cy="240" r="42" fill="#c8202f"/><path d="M196 222q34 18 68 0M196 258q34-18 68 0" stroke="#fff" stroke-width="3" stroke-dasharray="5 4" fill="none"/></svg>
+</div></div>
+
+<div class="wrap">
+<div class="cats"><a href="#shop"><span>🏏</span>Bats</a><a href="#shop"><span>⛑️</span>Protection</a><a href="#shop"><span>👟</span>Footwear</a><a href="#shop"><span>👕</span>Apparel</a></div>
+
+<section id="shop"><div class="head"><h2>Featured Products</h2><p>Hand-picked equipment at honest prices</p></div>
+<div class="grid">
+
+<div class="p"><span class="badge">-20%</span><div class="img"><svg viewBox="0 0 200 200"><g transform="rotate(35 100 100)"><rect x="90" y="6" width="20" height="52" rx="6" fill="#222"/><rect x="90" y="18" width="20" height="4" fill="#c8202f"/><rect x="90" y="30" width="20" height="4" fill="#c8202f"/><rect x="68" y="54" width="64" height="136" rx="12" fill="#e3bd7a"/><rect x="96" y="54" width="8" height="126" fill="#c99a52"/><rect x="68" y="150" width="64" height="9" fill="#c8202f"/></g></svg></div>
+<div class="info"><small>Bats</small><h3>English Willow Pro Bat</h3><div class="stars">★★★★★<i>(248)</i></div><div class="price"><b>₹7,999</b><s>₹9,999</s><em>20% off</em></div><a class="add" href="#shop">Add to Cart</a></div></div>
+
+<div class="p"><span class="badge n">NEW</span><div class="img"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="70" fill="#c8202f"/><circle cx="75" cy="70" r="22" fill="#fff" opacity=".18"/><path d="M40 70q60 30 120 0M40 130q60-30 120 0" stroke="#fff" stroke-width="4" stroke-dasharray="7 5" fill="none"/><path d="M100 30v140" stroke="#7a0f18" stroke-width="3" fill="none"/></svg></div>
+<div class="info"><small>Balls</small><h3>Leather Match Ball (Pack of 2)</h3><div class="stars">★★★★☆<i>(131)</i></div><div class="price"><b>₹1,299</b><s>₹1,599</s><em>19% off</em></div><a class="add" href="#shop">Add to Cart</a></div></div>
+
+<div class="p"><span class="badge">BESTSELLER</span><div class="img"><svg viewBox="0 0 200 200"><path d="M30 120Q30 40 100 40T170 120V150H30Z" fill="#12356b"/><path d="M30 120Q100 100 170 120" stroke="#f2b705" stroke-width="6" fill="none"/><rect x="40" y="118" width="120" height="58" rx="8" fill="#0b2347"/><g stroke="#cfd8e6" stroke-width="4"><path d="M55 125v45M75 125v45M95 125v45M115 125v45M135 125v45M150 125v45"/><path d="M42 140h116M42 158h116"/></g><circle cx="100" cy="70" r="9" fill="#f2b705"/></svg></div>
+<div class="info"><small>Protection</small><h3>Pro Series Helmet with Steel Grille</h3><div class="stars">★★★★★<i>(312)</i></div><div class="price"><b>₹3,499</b><s>₹4,299</s><em>19% off</em></div><a class="add" href="#shop">Add to Cart</a></div></div>
+
+<div class="p"><div class="img"><svg viewBox="0 0 200 200"><g fill="#f4f4f4" stroke="#999" stroke-width="3"><rect x="52" y="30" width="22" height="80" rx="10"/><rect x="78" y="22" width="22" height="88" rx="10"/><rect x="104" y="22" width="22" height="88" rx="10"/><rect x="130" y="30" width="22" height="80" rx="10"/><path d="M42 100l-18-22 14-10 22 28z"/></g><path d="M48 105h110v55q0 22-55 22t-55-22z" fill="#0e6b3a"/><rect x="48" y="105" width="110" height="14" fill="#0a4a28"/><path d="M62 135h82M62 152h82" stroke="#f2b705" stroke-width="4"/></svg></div>
+<div class="info"><small>Protection</small><h3>Batting Gloves – Pro Grip</h3><div class="stars">★★★★☆<i>(97)</i></div><div class="price"><b>₹1,899</b><s>₹2,299</s><em>17% off</em></div><a class="add" href="#shop">Add to Cart</a></div></div>
+
+<div class="p"><span class="badge">-15%</span><div class="img"><svg viewBox="0 0 200 200"><g fill="#f4f4f4" stroke="#8a8a8a" stroke-width="3"><rect x="40" y="14" width="52" height="172" rx="22"/><rect x="108" y="14" width="52" height="172" rx="22"/></g><g fill="#12356b"><rect x="48" y="50" width="36" height="34" rx="8"/><rect x="116" y="50" width="36" height="34" rx="8"/></g><g stroke="#c8202f" stroke-width="7"><path d="M36 60h60M36 120h60M104 60h60M104 120h60"/></g><g fill="#999"><rect x="48" y="96" width="36" height="5"/><rect x="116" y="96" width="36" height="5"/></g></svg></div>
+<div class="info"><small>Protection</small><h3>Lightweight Batting Pads (Pair)</h3><div class="stars">★★★★★<i>(184)</i></div><div class="price"><b>₹2,799</b><s>₹3,299</s><em>15% off</em></div><a class="add" href="#shop">Add to Cart</a></div></div>
+
+<div class="p"><div class="img"><svg viewBox="0 0 200 200"><rect x="20" y="168" width="160" height="8" rx="4" fill="#4c8a3a"/><g fill="#e3bd7a" stroke="#b78d46" stroke-width="2"><rect x="56" y="40" width="12" height="130" rx="4"/><rect x="94" y="40" width="12" height="130" rx="4"/><rect x="132" y="40" width="12" height="130" rx="4"/></g><g fill="#c8202f"><rect x="62" y="30" width="38" height="8" rx="4"/><rect x="100" y="30" width="38" height="8" rx="4"/></g><g fill="#999"><path d="M56 170h12l-6 14zM94 170h12l-6 14zM132 170h12l-6 14z"/></g></svg></div>
+<div class="info"><small>Accessories</small><h3>Wooden Stumps Set with Bails</h3><div class="stars">★★★★☆<i>(76)</i></div><div class="price"><b>₹999</b><s>₹1,299</s><em>23% off</em></div><a class="add" href="#shop">Add to Cart</a></div></div>
+
+<div class="p"><span class="badge n">NEW</span><div class="img"><svg viewBox="0 0 200 200"><path d="M24 150V80q0-12 12-12h22l14 24q10 14 30 20l50 12q18 6 18 22v4z" fill="#fff" stroke="#bbb" stroke-width="3"/><path d="M24 150h164v18q0 6-6 6H30q-6 0-6-6z" fill="#0e6b3a"/><path d="M60 92l30 20M72 80l34 24" stroke="#12356b" stroke-width="5" fill="none"/><g fill="#555"><rect x="60" y="174" width="6" height="8"/><rect x="90" y="174" width="6" height="8"/><rect x="120" y="174" width="6" height="8"/><rect x="150" y="174" width="6" height="8"/></g><path d="M36 78h20" stroke="#c8202f" stroke-width="5"/></svg></div>
+<div class="info"><small>Footwear</small><h3>Spike Cricket Shoes – Grip Max</h3><div class="stars">★★★★★<i>(205)</i></div><div class="price"><b>₹4,299</b><s>₹4,999</s><em>14% off</em></div><a class="add" href="#shop">Add to Cart</a></div></div>
+
+<div class="p"><span class="badge">-25%</span><div class="img"><svg viewBox="0 0 200 200"><path d="M70 28q30 22 60 0l50 24-20 42-20-8v90H60V86l-20 8L20 52z" fill="#12356b"/><path d="M70 28q30 22 60 0" stroke="#f2b705" stroke-width="6" fill="none"/><path d="M60 100h80M60 118h80" stroke="#f2b705" stroke-width="5"/><path d="M20 52l20 42M180 52l-20 42" stroke="#f2b705" stroke-width="5"/><circle cx="100" cy="150" r="14" fill="#fff" opacity=".9"/><text x="100" y="155" font-size="14" font-weight="800" text-anchor="middle" fill="#12356b">CP</text></svg></div>
+<div class="info"><small>Apparel</small><h3>Team Jersey – Dry-Fit</h3><div class="stars">★★★★☆<i>(143)</i></div><div class="price"><b>₹1,499</b><s>₹1,999</s><em>25% off</em></div><a class="add" href="#shop">Add to Cart</a></div></div>
+
+</div></section>
+
+<section id="why"><div class="head"><h2>Why Cricket Paradise?</h2><p>Everything a cricketer needs, in one place</p></div>
+<div class="feat"><div><span>🚚</span><h4>Fast Delivery</h4><p>Quick shipping to every corner of India.</p></div><div><span>✅</span><h4>Genuine Products</h4><p>100% authentic gear from trusted brands.</p></div><div><span>↩️</span><h4>Easy Returns</h4><p>7-day hassle-free return policy.</p></div><div><span>💳</span><h4>Secure Payment</h4><p>UPI, cards, net banking and COD.</p></div></div>
+<div class="banner"><h2>Big <em>End of Season</em> Sale – up to 30% off</h2><a class="btn" href="#shop">Grab the Deal</a></div></section>
+</div>
+
+<footer id="contact"><div class="wrap"><div class="fg">
+<div><div class="logo">Cricket<span>Paradise</span></div><p style="margin-top:8px;font-size:.9rem">Your one-stop destination for premium cricket equipment. Play hard, play proud.</p></div>
+<div><h5>Shop</h5><ul><li>Bats</li><li>Balls</li><li>Protection</li><li>Apparel</li></ul></div>
+<div><h5>Help</h5><ul><li>Shipping</li><li>Returns</li><li>Size Guide</li><li>FAQs</li></ul></div>
+<div><h5>Contact</h5><ul><li>📞 +91 98765 43210</li><li>✉️ hello@cricketparadise.in</li><li>📍 Uttar Pradesh, India</li></ul></div>
+</div><div class="copy">© 2026 Cricket Paradise. All rights reserved.</div></div></footer>
+</body>
+</html>
